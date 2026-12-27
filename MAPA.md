@@ -4,7 +4,7 @@ Prática da aula 2. Tela escolhida: `/eventos` da [Agenda Cultural](https://gith
 
 ## Conclusão
 
-- A tela tem 4 organismos, 10 moléculas e 10 átomos.
+- A tela tem 5 organismos, 9 moléculas e 10 átomos.
 - **Cinco átomos aparecem em duas ou mais moléculas:** Título, Texto, Link, Campo e Imagem. Contando as outras telas, o Botão e a Seleção também.
 - O pior conteúdo quebrou três coisas, e todas se corrigem na **Capa** ou no **Cartão**, não na página.
 
