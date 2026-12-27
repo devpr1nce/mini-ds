@@ -24,7 +24,7 @@ Sublinhado = aparece em mais de um lugar, nesta ou em outras telas. São os prim
       - Molécula: Refino (`.refinar`) → <u>Seleção</u> (2), <u>Campo</u>, <u>Caixa de seleção</u>
     - Molécula: Resumo (`.resultado`) → <u>Texto</u>, <u>Link</u> "Limpar filtros"
     - **Organismo:** <u>Grade de eventos</u> (`.grade`)
-      - Molécula: <u>Cartão de evento</u> (`.card`) → <u>Título</u>, <u>Texto</u>
+      - Organismo: <u>Cartão de evento</u> (`.card`) → <u>Título</u>, <u>Texto</u>
         - Molécula: <u>Capa</u> (`.capa`) → <u>Imagem</u>, <u>Etiqueta</u>
         - Molécula: <u>Data</u> (`.data`) → <u>Texto</u>
     - Molécula: <u>Estado vazio</u> (`div.vazio`), no lugar da grade → <u>Título</u>, <u>Texto</u>, <u>Link</u>
