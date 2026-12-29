@@ -23,6 +23,6 @@
   --color-surface: var(--color-white);
   --color-text: var(--color-ink-900);
   --color-muted: var(--color-ink-600);
-  --color-action-primary: var(--color-blue-600); /* experimente --color-blue-600 */
+  --color-action-primary: var(--color-ink-900); /* experimente --color-blue-600 */
   --color-on-action: var(--color-white);
 }
