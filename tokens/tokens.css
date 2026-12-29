@@ -1,0 +1,28 @@
+/* Mesmos tokens do tokens.json, escritos à mão.
+   Mudou um arquivo? Mude o outro também. */
+
+:root {
+  /* PRIMITIVOS: que valores existem.
+     Só este arquivo usa os de cor diretamente. */
+  --color-ink-900: #17153b;
+  --color-ink-600: #5a587a;
+  --color-white: #ffffff;
+  --color-blue-600: #2f4bff;
+
+  /* A escala de espaço e raio é usada direto pelos componentes. */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-4: 16px;
+  --space-6: 24px;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+
+  /* SEMÂNTICOS: para que servem.
+     É destes que os componentes dependem. */
+  --color-surface: var(--color-white);
+  --color-text: var(--color-ink-900);
+  --color-muted: var(--color-ink-600);
+  --color-action-primary: var(--color-blue-600); /* experimente --color-blue-600 */
+  --color-on-action: var(--color-white);
+}
